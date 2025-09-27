@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Simple Quiz App</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Simple Quiz App</h1>
+
+        <div id="quiz-box">
+            <div id="question-container">
+                <div id="question">Question text goes here</div>
+                <div id="options">
+                    <!-- Answer buttons will appear here -->
+                </div>
+            </div>
+
+            <button id="next-btn">Next</button>
+        </div>
+
+        <div id="result" class="hidden">
+            <h2>Your Score: <span id="score">0</span> / <span id="total"></span></h2>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
